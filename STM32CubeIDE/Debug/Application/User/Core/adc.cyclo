@@ -1,0 +1,4 @@
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/adc.c:31:6:MX_ADC1_Init	6
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/adc.c:112:6:MX_ADC2_Init	3
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/adc.c:168:6:HAL_ADC_MspInit	7
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/adc.c:251:6:HAL_ADC_MspDeInit	5

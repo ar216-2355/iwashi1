@@ -1,0 +1,4 @@
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Indicator/BoardId.c:33:9:BoardId_ReadNow	6
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Indicator/BoardId.c:69:6:BoardId_Init	2
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Indicator/BoardId.c:79:9:BoardId_GetBoot	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Indicator/BoardId.c:84:6:BoardId_UpdateLed	8

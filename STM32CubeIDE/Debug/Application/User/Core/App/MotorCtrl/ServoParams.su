@@ -1,0 +1,10 @@
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/ServoParams.c:84:26:FindDef	8	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/ServoParams.c:96:17:Crc32	12	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/ServoParams.c:110:6:ServoParams_SetDefaults	8	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/ServoParams.c:120:6:ServoParams_Load	24	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/ServoParams.c:148:7:ServoParams_Get	8	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/ServoParams.c:158:7:ServoParams_GetWritten	0	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/ServoParams.c:163:6:ServoParams_IsValid	8	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/ServoParams.c:168:9:ServoParams_Set	8	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/ServoParams.c:201:9:ServoParams_GetFlags	16	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/ServoParams.c:215:9:ServoParams_Save	40	static

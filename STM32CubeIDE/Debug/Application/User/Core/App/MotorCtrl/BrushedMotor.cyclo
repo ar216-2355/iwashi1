@@ -1,0 +1,16 @@
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:74:13:SetChannelDuty	6
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:80:13:AllFetsOff	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:91:13:ApplyDuty	9
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:147:6:BrushedMotor_Init	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:166:6:BrushedMotor_SetDuty	2
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:179:6:BrushedMotor_Brake	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:192:6:BrushedMotor_Coast	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:200:6:BrushedMotor_SetTorque	2
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:213:6:BrushedMotor_SetSpeed	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:219:9:BrushedMotor_GetEffectiveDuty	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:224:9:BrushedMotor_GetTargetSpeedCps	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:229:9:BrushedMotor_GetTargetCurrentMa	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:234:15:BrushedMotor_GetMode	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:239:13:UpdateTorqueMode	22
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:343:13:UpdateSpeedMode	7
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:386:6:BrushedMotor_Update	3

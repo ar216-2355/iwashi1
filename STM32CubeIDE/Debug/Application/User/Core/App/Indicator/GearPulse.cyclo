@@ -1,0 +1,6 @@
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Indicator/GearPulse.c:35:16:FloorDiv	3
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Indicator/GearPulse.c:45:13:WriteOutput	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Indicator/GearPulse.c:51:6:GearPulse_Init	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Indicator/GearPulse.c:60:6:GearPulse_Update	4
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Indicator/GearPulse.c:78:10:GearPulse_GetAngleX10	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Indicator/GearPulse.c:84:9:GearPulse_GetRevolutions	1

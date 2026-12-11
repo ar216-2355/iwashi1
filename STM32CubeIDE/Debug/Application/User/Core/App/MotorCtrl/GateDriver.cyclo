@@ -1,0 +1,5 @@
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/GateDriver.c:4:6:GateDriver_Init	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/GateDriver.c:11:6:GateDriver_Enable	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/GateDriver.c:16:6:GateDriver_Disable	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/GateDriver.c:21:6:GateDriver_IsFaulted	1
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/GateDriver.c:26:6:GateDriver_SetCalibrationMode	1

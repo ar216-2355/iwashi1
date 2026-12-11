@@ -1,0 +1,16 @@
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:74:13:SetChannelDuty	16	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:80:13:AllFetsOff	8	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:91:13:ApplyDuty	32	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:147:6:BrushedMotor_Init	8	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:166:6:BrushedMotor_SetDuty	16	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:179:6:BrushedMotor_Brake	8	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:192:6:BrushedMotor_Coast	8	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:200:6:BrushedMotor_SetTorque	16	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:213:6:BrushedMotor_SetSpeed	16	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:219:9:BrushedMotor_GetEffectiveDuty	4	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:224:9:BrushedMotor_GetTargetSpeedCps	4	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:229:9:BrushedMotor_GetTargetCurrentMa	4	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:234:15:BrushedMotor_GetMode	4	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:239:13:UpdateTorqueMode	64	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:343:13:UpdateSpeedMode	24	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/MotorCtrl/BrushedMotor.c:386:6:BrushedMotor_Update	8	static

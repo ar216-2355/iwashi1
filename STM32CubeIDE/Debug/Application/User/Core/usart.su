@@ -1,0 +1,3 @@
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/usart.c:31:6:MX_USART1_UART_Init	8	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/usart.c:74:6:HAL_UART_MspInit	128	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/usart.c:125:6:HAL_UART_MspDeInit	16	static

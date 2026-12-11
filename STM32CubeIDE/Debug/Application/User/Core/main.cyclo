@@ -1,0 +1,6 @@
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/main.c:445:13:StatusLed_Update	3
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/main.c:452:13:ErrorLed_Update	4
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/main.c:482:13:CurrentZeroRecal_Update	3
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/main.c:653:5:main	2
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/main.c:875:6:SystemClock_Config	3
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/main.c:925:6:Error_Handler	1

@@ -1,0 +1,12 @@
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Sensing/CurrentSensor.c:104:13:SetChannelSamplingTime	40	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Sensing/CurrentSensor.c:118:13:RunOneShotScan	16	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Sensing/CurrentSensor.c:141:6:CurrentSensor_Init	72	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Sensing/CurrentSensor.c:230:6:CurrentSensor_UpdateVbus	0	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Sensing/CurrentSensor.c:257:7:CurrentSensor_GetVbusMv	0	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Sensing/CurrentSensor.c:262:7:CurrentSensor_GetBoardIdRatio	0	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Sensing/CurrentSensor.c:267:28:CurrentSensor_GetData	0	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Sensing/CurrentSensor.c:272:10:CurrentSensor_GetCalibrationStatus	0	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Sensing/CurrentSensor.c:277:6:CurrentSensor_DidCalibrationTimeout	0	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Sensing/CurrentSensor.c:282:6:CurrentSensor_ZeroCalibrate	0	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Sensing/CurrentSensor.c:296:6:HAL_ADC_ConvCpltCallback	16	static
+/Users/saitoureiji/STM32CubeIDE/workspace_1.17.0/iwashi1/Core/Src/App/Sensing/CurrentSensor.c:389:6:HAL_ADC_ErrorCallback	0	static
